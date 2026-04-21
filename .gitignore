@@ -1,0 +1,13 @@
+# Compiled test binaries
+test/_test_*
+test/_integration_test
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# C object files and binaries
+*.o
+*.a
+src/*.out
